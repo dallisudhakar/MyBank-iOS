@@ -107,3 +107,15 @@ The project includes six unit tests covering authentication and customer data re
 ## Disclaimer
 
 This application is developed for demonstration and assessment purposes only. It is not intended for real banking operations.
+
+<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-12-14 at 19 53 11" src="https://github.com/user-attachments/assets/3f7d3814-05da-4550-871a-ed6c20819efc" />
+
+<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-12-14 at 19 53 26" src="https://github.com/user-attachments/assets/361de867-48d4-4e54-9a02-f26117b8c1e0" />
+
+<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-12-14 at 19 52 53" src="https://github.com/user-attachments/assets/7389694a-5933-4314-9830-ba254e01a60b" />
+
+<img width="1320" height="2868" alt="Simulator Screenshot - iPhone 17 Pro Max - 2026-12-14 at 19 53 20" src="https://github.com/user-attachments/assets/5e75cec6-1be4-4f9a-bff7-4e39bed845f8" />
+
+
+
+
